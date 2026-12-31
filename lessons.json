@@ -1,5 +1,5 @@
 [
-{"n":1,"title":"Where is my phone?","level":"A1","color":"#1DBDAD","opens":"2026-12-29","video":{"title":"Coffee and chat","url":"https://www.youtube.com/watch?v=wlL-D7nxWt8"},"cards":[
+{"n":1,"title":"Where is my phone?","level":"A1","color":"#1DBDAD","opens":"2026-12-29","video":{"title":"Coffee and chat","url":"https://www.youtube.com/watch?v=wlL-D7nxWt8"},"language":"en","story":{"id":"story_en_a1_1","title":"The lost phone","text":["Sami looks for his phone. It is not on the table. It is not under the bed.","He looks in his bag. He finds his keys and a card. No phone!","He asks his friend, \"Can you help me?\" His friend calls the phone.","They hear it! It is in the fridge, next to the milk."],"ask":[["What does Sami find in his bag?","His keys and a card."],["Where is the phone?","It is in the fridge, next to the milk."]],"at":[2.31,9.35,15.71,21.58],"atMan":[2.36,9.51,16.01,21.8]},"speak":"Say where five things are in your home. Use in, on, under and next to.","write":"Write four sentences about where your things are.","cards":[
   {"id":"w1_phone","word":"phone","sentence":"My phone is in my bag.","say":1.46,"sayMan":1.79},
   {"id":"w1_keys","word":"keys","sentence":"Where are my keys?","say":1.43,"sayMan":1.37},
   {"id":"w1_bag","word":"bag","sentence":"My bag is on the chair.","say":1.68,"sayMan":1.52},
@@ -160,7 +160,7 @@
   {"id":"w2_water","word":"water","sentence":"The water is in my bag.","at":742,"say":1.5,"sayMan":1.48},
   {"id":"w1_clean","word":"clean","sentence":"My house is clean.","at":751,"say":1.41,"sayMan":1.73}
 ]},
-{"n":2,"title":"What is in your bag?","level":"A1","color":"#FF8DB8","opens":"2027-01-05","video":{"title":"What’s in my bag?","url":"https://www.youtube.com/watch?v=_Wc9iN5hT_0"},"cards":[
+{"n":2,"title":"What is in your bag?","level":"A1","color":"#FF8DB8","opens":"2027-01-05","video":{"title":"What’s in my bag?","url":"https://www.youtube.com/watch?v=_Wc9iN5hT_0"},"language":"en","story":{"id":"story_en_a1_2","title":"A big bag","text":["Lina has a big bag. She needs it for work.","In the bag, she has money, a card, a book and some water.","Today she wants to read on the bus. She looks in her bag. The book is not there!","It is OK. She likes the bus. She looks at the city and drinks her water."],"ask":[["What is in Lina's bag? Say three things.","Money, a card and some water."],["What does Lina do on the bus?","She looks at the city and drinks her water."]],"at":[2.18,6.9,11.84,18.99],"atMan":[2.12,6.71,11.27,18.46]},"speak":"Open your bag. Say what is in it and why you need it.","write":"Write four sentences about what is in your bag.","cards":[
   {"id":"w2_money","word":"money","sentence":"My money is in my bag.","say":1.33,"sayMan":1.45},
   {"id":"w2_book","word":"book","sentence":"This is my book.","say":1.4,"sayMan":1.27},
   {"id":"w2_card","word":"card","sentence":"This is my bank card.","say":1.38,"sayMan":1.49},
@@ -172,7 +172,7 @@
   {"id":"w2_big","word":"big","sentence":"This bag is big.","say":1.45,"sayMan":1.48},
   {"id":"w2_small","word":"small","sentence":"This bag is small.","say":1.41,"sayMan":1.48}
 ]},
-{"n":3,"title":"My morning","level":"A1","color":"#FFC629","opens":"2027-01-12","video":{"title":"A day in my life","url":"https://www.youtube.com/watch?v=VJyK8k2GJoY"},"cards":[
+{"n":3,"title":"My morning","level":"A1","color":"#FFC629","opens":"2027-01-12","video":{"title":"A day in my life","url":"https://www.youtube.com/watch?v=VJyK8k2GJoY"},"language":"en","story":{"id":"story_en_a1_3","title":"An early morning","text":["Adam wakes up early. It is six in the morning.","He eats breakfast and drinks coffee. Then he goes to work.","He starts work at eight and finishes at four. He has lunch with his friends.","At night, he makes dinner at home. He is tired, but it was a good day."],"ask":[["What time does Adam wake up?","At six in the morning."],["What does he do at night?","He makes dinner at home."]],"at":[2.42,7.17,12.52,18.72],"atMan":[2.42,7.23,12.6,18.98]},"speak":"Tell the story of your morning. Start with \"I wake up at...\"","write":"Write four sentences about your day.","cards":[
   {"id":"w3_morning","word":"morning","sentence":"Good morning!","say":1.52,"sayMan":1.41},
   {"id":"w3_day","word":"day","sentence":"It is a good day.","say":1.42,"sayMan":1.48},
   {"id":"w3_night","word":"night","sentence":"Good night!","say":1.65,"sayMan":1.46},
@@ -189,7 +189,7 @@
   {"id":"w3_lunch","word":"lunch","sentence":"I eat lunch at 12.","say":1.81,"sayMan":1.64},
   {"id":"w3_dinner","word":"dinner","sentence":"I eat dinner at night.","say":1.55,"sayMan":1.46}
 ]},
-{"n":4,"title":"At the store","level":"A1","color":"#6242F0","opens":"2027-01-19","video":{"title":"Chat with me about foods","url":"https://www.youtube.com/watch?v=5e0hnKuaxiI"},"cards":[
+{"n":4,"title":"At the store","level":"A1","color":"#6242F0","opens":"2027-01-19","video":{"title":"Chat with me about foods","url":"https://www.youtube.com/watch?v=5e0hnKuaxiI"},"language":"en","story":{"id":"story_en_a1_4","title":"Too expensive","text":["Nora goes to the store. She wants food for dinner.","She buys bread, rice and vegetables. They are cheap today.","She sees some meat. It is good, but the price is high. \"This is too expensive,\" she says.","So she buys eggs and some fruit. She pays, and the man gives her the change."],"ask":[["Why does Nora not buy the meat?","It is too expensive."],["What does she buy? Say three things.","Bread, rice, vegetables, eggs or fruit."]],"at":[2.33,7.26,13.26,21.66],"atMan":[2.37,7.42,13.17,21.21]},"speak":"You are at the store. Ask for three things and ask how much they cost.","write":"Write your shopping list. Then write three sentences about it.","cards":[
   {"id":"w4_store","word":"store","sentence":"I go to the store.","say":1.44,"sayMan":1.67},
   {"id":"w4_food","word":"food","sentence":"The food is on the table.","say":1.44,"sayMan":1.56},
   {"id":"w4_buy","word":"buy","sentence":"I buy milk at the store.","say":1.71,"sayMan":1.55},
@@ -210,5 +210,145 @@
   {"id":"w4_favorite","word":"favorite","sentence":"My favorite food is rice.","say":1.78,"sayMan":1.73},
   {"id":"w4_more","word":"more","sentence":"I want more rice.","say":1.39,"sayMan":1.37},
   {"id":"w4_change","word":"change","sentence":"Here is your change.","say":1.48,"sayMan":1.6}
+]},
+{"n":1,"title":"A trip to the city","language":"en","level":"A2","color":"#1DBDAD","story":{"id":"story_en_a2_1","title":"The wrong museum","text":["Last Saturday, Maya took the train to the city. It was crowded, and there was a delay, so she stood for an hour with her suitcase.","She wanted to visit the famous art museum. She crossed a big square, but then she got lost. She asked a man for help, but he was a tourist, too!","At last she found the entrance. She bought a ticket and walked in. But there was no art. It was full of old trains!","Maya laughed. She stayed for two hours, and she loved it."],"ask":[["Why was Maya's trip long?","There was a delay, and the train was crowded."],["What was in the museum?","Old trains, not art."]],"at":[2.19,11.19,21.45,30.21],"atMan":[2.28,10.65,20.38,29.17]},"speak":"Tell a friend about a trip you took. Where did you go? What went wrong?","write":"Write five sentences about a city you visited. Use three new words.","cards":[
+  {"id":"en_a2_cross","word":"cross","sentence":"We cross the street at the light.","say":1.44,"sayMan":1.71},
+  {"id":"en_a2_crowded","word":"crowded","sentence":"The train is crowded in the morning.","say":1.57,"sayMan":1.75},
+  {"id":"en_a2_tourist","word":"tourist","sentence":"A tourist asked me for help.","say":1.78,"sayMan":1.49},
+  {"id":"en_a2_traffic","word":"traffic","sentence":"There is a lot of traffic today.","say":1.45,"sayMan":1.59},
+  {"id":"en_a2_entrance","word":"entrance","sentence":"Meet me at the entrance.","say":1.76,"sayMan":1.52},
+  {"id":"en_a2_square","word":"square","sentence":"We met our friends in the square.","say":1.41,"sayMan":1.53},
+  {"id":"en_a2_museum","word":"museum","sentence":"The museum opens at ten.","say":1.84,"sayMan":1.68},
+  {"id":"en_a2_passenger","word":"passenger","sentence":"Every passenger needs a ticket.","say":1.82,"sayMan":1.89},
+  {"id":"en_a2_suitcase","word":"suitcase","sentence":"My suitcase is too heavy.","say":1.59,"sayMan":2.24},
+  {"id":"en_a2_lost","word":"lost","sentence":"We got lost in the old city.","say":1.53,"sayMan":1.66},
+  {"id":"en_a2_popular","word":"popular","sentence":"This is a popular place to eat.","say":1.7,"sayMan":1.61},
+  {"id":"en_a2_delay","word":"delay","sentence":"Sorry, there is a short delay.","say":1.53,"sayMan":1.52}
+]},
+{"n":2,"title":"Feeling better","language":"en","level":"A2","color":"#FF8DB8","story":{"id":"story_en_a2_2","title":"Sam's bad week","text":["On Monday, Sam hurt his ankle. On Tuesday, he had a toothache. By Wednesday, he felt weak, and his stomach hurt, too.","His sister was worried. \"You need an appointment,\" she said. She called the doctor.","The nurse took his temperature, and the doctor asked a few questions. \"What did you eat this week?\" she said. \"Only cookies,\" said Sam.","The doctor smiled. \"You don't need a pill. You need vegetables, some sleep and a dentist!\""],"ask":[["What hurt on Tuesday?","His tooth."],["What does Sam need?","Vegetables, some sleep and a dentist."]],"at":[2.24,11.33,17.92,28.24],"atMan":[2.12,10.63,16.83,26.67]},"speak":"You are at the doctor. Say what hurts, when it started and what you did.","write":"Write five sentences about a time you felt sick. Use three new words.","cards":[
+  {"id":"en_a2_ankle","word":"ankle","sentence":"I hurt my ankle on the stairs.","say":1.43,"sayMan":1.6},
+  {"id":"en_a2_temperature","word":"temperature","sentence":"The nurse took my temperature.","say":1.78,"sayMan":1.77},
+  {"id":"en_a2_pill","word":"pill","sentence":"Take one pill after dinner.","say":1.43,"sayMan":1.47},
+  {"id":"en_a2_weak","word":"weak","sentence":"I feel weak when I do not eat.","say":1.45,"sayMan":1.61},
+  {"id":"en_a2_toothache","word":"toothache","sentence":"I have a bad toothache.","say":1.73,"sayMan":1.62},
+  {"id":"en_a2_dentist","word":"dentist","sentence":"The dentist looked at my teeth.","say":1.83,"sayMan":1.67},
+  {"id":"en_a2_stomach","word":"stomach","sentence":"My stomach hurts after lunch.","say":1.38,"sayMan":1.48},
+  {"id":"en_a2_relax","word":"relax","sentence":"I relax with a cup of tea.","say":1.71,"sayMan":1.62},
+  {"id":"en_a2_sleepy","word":"sleepy","sentence":"The medicine makes me sleepy.","say":1.45,"sayMan":1.59},
+  {"id":"en_a2_worried","word":"worried","sentence":"My mom was worried about me.","say":1.69,"sayMan":1.71},
+  {"id":"en_a2_appointment","word":"appointment","sentence":"I have an appointment at four.","say":1.78,"sayMan":1.66},
+  {"id":"en_a2_patient","word":"patient","sentence":"The doctor sees one patient at a time.","say":1.8,"sayMan":1.55}
+]},
+{"n":1,"title":"My new job","language":"en","level":"B1","color":"#1DBDAD","story":{"id":"story_en_b1_1","title":"The first shift","text":["When Dana sent her application to the hotel, she didn't expect an answer. She had no experience, and the deadline was only an hour away. Two days later, they hired her.","Her first shift was at night. She was responsible for the front desk, and her only duty was to answer the phone. At two in the morning, it rang. A guest had locked himself out on his balcony, in his pajamas.","Dana stayed calm. She found the key, ran up six floors and opened the door. The guest was so grateful that he wrote to the manager.","A month later, Dana got her first promotion. Her parents were proud, and she still laughs when the phone rings at two."],"ask":[["Why was Dana surprised to get the job?","She had no experience, and she applied an hour before the deadline."],["What had happened to the guest?","He had locked himself out on his balcony."]],"at":[1.9,13.04,26.31,35.24],"atMan":[1.77,12.25,25.09,33.65]},"speak":"Talk for one minute about your job or a job you would like. What are your duties?","write":"Write a short message to a manager. Say why they should hire you. Use four new words.","cards":[
+  {"id":"en_b1_career","word":"career","sentence":"She started a new career at forty.","say":1.46,"sayMan":1.59},
+  {"id":"en_b1_application","word":"application","sentence":"I sent my application online.","say":1.86,"sayMan":1.85},
+  {"id":"en_b1_hire","word":"hire","sentence":"They want to hire two more people.","say":1.3,"sayMan":1.34},
+  {"id":"en_b1_experience","word":"experience","sentence":"Do you have experience with children?","say":1.9,"sayMan":2.02},
+  {"id":"en_b1_deadline","word":"deadline","sentence":"The deadline is Friday at noon.","say":1.78,"sayMan":1.45},
+  {"id":"en_b1_shift","word":"shift","sentence":"My shift ends at midnight.","say":1.39,"sayMan":1.71},
+  {"id":"en_b1_responsible","word":"responsible","sentence":"I am responsible for the keys.","say":1.9,"sayMan":2.05},
+  {"id":"en_b1_duty","word":"duty","sentence":"My first duty is to open the store.","say":1.54,"sayMan":1.47},
+  {"id":"en_b1_efficient","word":"efficient","sentence":"She found a more efficient way to work.","say":1.69,"sayMan":1.46},
+  {"id":"en_b1_promotion","word":"promotion","sentence":"He got a promotion after one year.","say":1.88,"sayMan":1.57},
+  {"id":"en_b1_proud","word":"proud","sentence":"My parents are so proud of me.","say":1.39,"sayMan":1.65},
+  {"id":"en_b1_patience","word":"patience","sentence":"A new job takes time and patience.","say":1.74,"sayMan":1.62}
+]},
+{"n":2,"title":"Something is broken","language":"en","level":"B1","color":"#FF8DB8","story":{"id":"story_en_b1_2","title":"Water everywhere","text":["Omar was asleep when he heard a strange noise. He walked into the kitchen and stepped into cold water. A pipe had broken under the sink.","He turned off the water immediately and called his landlord. \"I can recommend a plumber,\" the landlord said, \"but he isn't available until Monday.\" Omar was annoyed. It was Friday night.","Then his neighbor knocked on the door. Water was dripping through her ceiling! Luckily, she wasn't angry. She was an engineer, and she kept her equipment in her van.","In twenty minutes, she had fixed the pipe. There was some damage, but Omar had made a new friend."],"ask":[["Why was Omar annoyed?","The plumber wasn't available until Monday."],["Who fixed the pipe?","His neighbor, who is an engineer."]],"at":[1.9,10.6,22.67,32.7],"atMan":[1.95,10.34,22.14,31.89]},"speak":"Something you bought is broken. Explain the problem and ask for a refund.","write":"Write an email to a landlord about a problem at home. Use four new words.","cards":[
+  {"id":"en_b1_landlord","word":"landlord","sentence":"I called the landlord about the heat.","say":1.56,"sayMan":1.51},
+  {"id":"en_b1_pipe","word":"pipe","sentence":"Water is coming out of the pipe.","say":1.44,"sayMan":1.29},
+  {"id":"en_b1_damage","word":"damage","sentence":"The storm did a lot of damage.","say":1.57,"sayMan":1.62},
+  {"id":"en_b1_immediately","word":"immediately","sentence":"Please turn off the water immediately!","say":1.79,"sayMan":1.68},
+  {"id":"en_b1_available","word":"available","sentence":"The plumber is available tomorrow.","say":1.64,"sayMan":1.72},
+  {"id":"en_b1_ladder","word":"ladder","sentence":"Hold the ladder for me, please.","say":1.37,"sayMan":1.62},
+  {"id":"en_b1_install","word":"install","sentence":"They will install a new sink today.","say":1.74,"sayMan":1.65},
+  {"id":"en_b1_warranty","word":"warranty","sentence":"The TV is still under warranty.","say":1.5,"sayMan":1.64},
+  {"id":"en_b1_refund","word":"refund","sentence":"I would like a refund, please.","say":1.76,"sayMan":1.67},
+  {"id":"en_b1_recommend","word":"recommend","sentence":"Can you recommend a good electrician?","say":1.8,"sayMan":1.9},
+  {"id":"en_b1_annoyed","word":"annoyed","sentence":"My neighbor was annoyed by the noise.","say":1.64,"sayMan":1.79},
+  {"id":"en_b1_equipment","word":"equipment","sentence":"He keeps his equipment in the van.","say":1.74,"sayMan":1.69}
+]},
+{"n":1,"title":"Making up your mind","language":"en","level":"B2","color":"#1DBDAD","story":{"id":"story_en_b2_1","title":"Two offers","text":["Leila had two job offers and one weekend to decide. The first was the sensible choice: good pay, a nice office and no surprises. The second was with a tiny company that might not exist in a year. It was risky, but the hours were flexible and the work sounded exciting.","Her father wanted her to take the safe one. \"You'll regret the other one,\" he said. Her best friend saw it from a different perspective. \"You always say you can't tolerate being bored,\" she reminded her.","In the end, Leila found a compromise. She asked the small company for a six-month contract, and she asked the big one to wait. To her surprise, both said yes.","She still doubts herself now and then. But nobody can predict the outcome of a choice, and she sleeps better for having made one."],"ask":[["Why was the second offer risky?","The company was tiny and might not exist in a year."],["What was Leila's compromise?","A six-month contract at the small company while the big one waited."]],"at":[1.71,19.4,30.95,41.38],"atMan":[1.73,18.2,29.52,39.48]},"speak":"Describe a hard choice you made. Give both sides, then say what you chose and why.","write":"Should people choose a safe job or an exciting one? Write a paragraph and give two reasons.","cards":[
+  {"id":"en_b2_perspective","word":"perspective","sentence":"Try to see it from my perspective.","say":1.9,"sayMan":1.72},
+  {"id":"en_b2_exaggerate","word":"exaggerate","sentence":"Don't exaggerate! It was a small fish.","say":1.87,"sayMan":2.06},
+  {"id":"en_b2_compromise","word":"compromise","sentence":"We reached a compromise about the trip.","say":1.89,"sayMan":1.79},
+  {"id":"en_b2_doubt","word":"doubt","sentence":"I doubt she will change her mind.","say":1.59,"sayMan":1.3},
+  {"id":"en_b2_sensible","word":"sensible","sentence":"Taking an umbrella was a sensible idea.","say":1.67,"sayMan":1.76},
+  {"id":"en_b2_valid","word":"valid","sentence":"You have a valid reason to be upset.","say":1.63,"sayMan":1.47},
+  {"id":"en_b2_regret","word":"regret","sentence":"You might regret spending all that money.","say":1.72,"sayMan":1.62},
+  {"id":"en_b2_risky","word":"risky","sentence":"Quitting without a new job is risky.","say":1.64,"sayMan":1.75},
+  {"id":"en_b2_tolerate","word":"tolerate","sentence":"I can't tolerate loud music at night.","say":1.84,"sayMan":1.65},
+  {"id":"en_b2_outcome","word":"outcome","sentence":"Nobody can predict the outcome.","say":1.5,"sayMan":1.66},
+  {"id":"en_b2_flexible","word":"flexible","sentence":"My hours are flexible, so pick any day.","say":1.73,"sayMan":1.6},
+  {"id":"en_b2_temptation","word":"temptation","sentence":"I couldn't resist the temptation.","say":1.99,"sayMan":2.01}
+]},
+{"n":2,"title":"News and gossip","language":"en","level":"B2","color":"#FF8DB8","story":{"id":"story_en_b2_2","title":"The famous sandwich","text":["It began with an anonymous message in the neighborhood group: \"The bakery on Hill Street is closing forever.\" Within an hour, the story had spread through the whole town.","The reaction was enormous. People who hadn't visited in years stood in line for one last sandwich. Someone even blamed the mayor, and there was a small controversy about parking.","Rita, the owner, was confused. She had only put up a sign that said \"Closed Monday.\" Somebody had taken a misleading photo that cut off the second word.","She told everyone the truth, of course. But small shops struggle, and it had been her best week ever. So on the next sign, she wrote, \"Closing soon. At six o'clock.\""],"ask":[["What did the sign really say?","\"Closed Monday.\""],["Why was the week good for Rita?","So many people came that it was her best week ever."]],"at":[2.09,12.01,23.27,33.07],"atMan":[2.07,11.62,22.09,31.6]},"speak":"Tell a piece of news you heard this week. How do you know that it is true?","write":"Write a short comment on this idea: \"Phones should be banned at dinner.\" Agree or disagree.","cards":[
+  {"id":"en_b2_gossip","word":"gossip","sentence":"Let's not gossip about the neighbors.","say":1.77,"sayMan":1.72},
+  {"id":"en_b2_scandal","word":"scandal","sentence":"The scandal was on every front page.","say":1.7,"sayMan":1.56},
+  {"id":"en_b2_misleading","word":"misleading","sentence":"The headline was misleading.","say":1.82,"sayMan":1.68},
+  {"id":"en_b2_ban","word":"ban","sentence":"They want to ban cars from downtown.","say":1.34,"sayMan":1.35},
+  {"id":"en_b2_reaction","word":"reaction","sentence":"What was her reaction to the news?","say":1.85,"sayMan":1.69},
+  {"id":"en_b2_spread","word":"spread","sentence":"The story spread in a few minutes.","say":1.53,"sayMan":1.51},
+  {"id":"en_b2_anonymous","word":"anonymous","sentence":"I got a call from an anonymous fan.","say":1.74,"sayMan":1.7},
+  {"id":"en_b2_criticism","word":"criticism","sentence":"He does not take criticism well.","say":1.87,"sayMan":1.7},
+  {"id":"en_b2_distract","word":"distract","sentence":"Turn off your phone so it can't distract you.","say":1.86,"sayMan":1.64},
+  {"id":"en_b2_struggle","word":"struggle","sentence":"Small shops struggle to stay open.","say":1.42,"sayMan":1.54},
+  {"id":"en_b2_influence","word":"influence","sentence":"Our friends influence what we buy.","say":1.75,"sayMan":1.69},
+  {"id":"en_b2_controversy","word":"controversy","sentence":"The new rule caused a lot of controversy.","say":1.91,"sayMan":1.87}
+]},
+{"n":1,"title":"Big decisions","language":"en","level":"C1","color":"#1DBDAD","story":{"id":"story_en_c1_1","title":"Taking the plunge","text":["For eleven years, Hana's job had been comfortable, well paid and unbearably tedious. She had a plan, of course: a little bookshop by the sea. She had been carrying it around for so long that it had started to feel like furniture.","The drawbacks were obvious. It meant sacrificing a steady income, and everybody she trusted was wary of the idea. She dithered through one winter, and then another, swapping one spreadsheet for the next.","What finally moved her was not courage but a customer in someone else's shop, an old man who picked up a novel and said, with total conviction, \"I should have read this thirty years ago.\"","She took the plunge that spring. The shop is small, and some months are daunting. But when friends try to reassure her that she can always go back, she just laughs. Her intuition has already answered."],"ask":[["What does it mean that the plan felt like furniture?","It had been there so long that she no longer noticed it."],["What finally made her decide?","An old man's words about a book he should have read thirty years ago."]],"at":[1.91,15.72,28.26,39.98],"atMan":[1.97,14.69,26.42,37.04]},"speak":"Persuade a friend to take, or not to take, a big risk. Admit one drawback of your own view.","write":"Write about a decision you put off for too long. What finally moved you?","cards":[
+  {"id":"en_c1_daunting","word":"daunting","sentence":"Moving abroad alone can be daunting.","say":1.82,"sayMan":1.63},
+  {"id":"en_c1_drawback","word":"drawback","sentence":"The only drawback is the long drive.","say":1.69,"sayMan":1.58},
+  {"id":"en_c1_sacrifice","word":"sacrifice","sentence":"It was a sacrifice, but it was worth it.","say":1.9,"sayMan":1.64},
+  {"id":"en_c1_intuition","word":"intuition","sentence":"My intuition told me to say no.","say":1.86,"sayMan":1.67},
+  {"id":"en_c1_reassure","word":"reassure","sentence":"She called to reassure her parents.","say":1.84,"sayMan":1.68},
+  {"id":"en_c1_wary","word":"wary","sentence":"Be wary of offers that sound too good.","say":1.76,"sayMan":1.76},
+  {"id":"en_c1_dither","word":"dither","sentence":"Don't dither! The sale ends tonight.","say":1.49,"sayMan":1.41},
+  {"id":"en_c1_plunge","word":"plunge","sentence":"I finally took the plunge and quit.","say":1.49,"sayMan":1.57},
+  {"id":"en_c1_tedious","word":"tedious","sentence":"Filling out the forms was tedious.","say":1.51,"sayMan":1.43},
+  {"id":"en_c1_speculate","word":"speculate","sentence":"We can only speculate about the reason.","say":1.87,"sayMan":1.67},
+  {"id":"en_c1_swap","word":"swap","sentence":"Would you swap your job for mine?","say":1.59,"sayMan":1.28},
+  {"id":"en_c1_conviction","word":"conviction","sentence":"She spoke with real conviction.","say":1.61,"sayMan":1.86}
+]},
+{"n":2,"title":"What people are like","language":"en","level":"C1","color":"#FF8DB8","story":{"id":"story_en_c1_2","title":"Uncle Walter","text":["Everyone in the family has a story about Uncle Walter. He is, to be candid, eccentric. He wears two hats in winter, names his umbrellas and once brought his own chair to a wedding.","My mother used to be cynical about him. \"It's all a performance,\" she would say. Then my cousin threw a spectacular tantrum at a family dinner, and while the rest of us stared at our plates, Walter sat down on the floor beside her and asked, quite seriously, which umbrella she would like to meet.","He has that kind of rapport with children, and with anyone who feels out of place. He is tactful without ever being false, and far too humble to notice it.","I used to think that quirky people were simply hiding something. In his case, I was right. He was hiding how closely he pays attention."],"ask":[["How did Walter calm the child down?","He sat beside her and asked which umbrella she would like to meet."],["What was Walter hiding?","How closely he pays attention to people."]],"at":[1.78,13.01,30.43,39.43],"atMan":[1.86,12.42,28.02,36.73]},"speak":"Describe someone you know well, without using \"nice\", \"good\" or \"kind\".","write":"Write a short portrait of a person who surprised you. Show it with one small scene.","cards":[
+  {"id":"en_c1_tactful","word":"tactful","sentence":"Tell him the truth, but be tactful.","say":1.51,"sayMan":1.62},
+  {"id":"en_c1_candid","word":"candid","sentence":"To be candid, I didn't enjoy it.","say":1.59,"sayMan":1.71},
+  {"id":"en_c1_cynical","word":"cynical","sentence":"He is cynical about big promises.","say":1.51,"sayMan":1.58},
+  {"id":"en_c1_eccentric","word":"eccentric","sentence":"My eccentric uncle wears two hats.","say":1.9,"sayMan":1.65},
+  {"id":"en_c1_resilient","word":"resilient","sentence":"Children are more resilient than we think.","say":1.91,"sayMan":1.68},
+  {"id":"en_c1_humble","word":"humble","sentence":"She won the prize but stayed humble.","say":1.48,"sayMan":1.41},
+  {"id":"en_c1_naive","word":"naive","sentence":"It was naive of me to believe him.","say":1.59,"sayMan":1.98},
+  {"id":"en_c1_hypocritical","word":"hypocritical","sentence":"It is hypocritical to break your own rules.","say":1.62,"sayMan":1.78},
+  {"id":"en_c1_sarcasm","word":"sarcasm","sentence":"He missed the sarcasm in her voice.","say":1.92,"sayMan":1.63},
+  {"id":"en_c1_quirky","word":"quirky","sentence":"They live in a quirky little house.","say":1.4,"sayMan":1.53},
+  {"id":"en_c1_rapport","word":"rapport","sentence":"The coach has a great rapport with the team.","say":1.73,"sayMan":1.6},
+  {"id":"en_c1_tantrum","word":"tantrum","sentence":"The boy threw a tantrum in the store.","say":1.5,"sayMan":1.56}
+]},
+{"n":1,"title":"Between the lines","language":"en","level":"C2","color":"#1DBDAD","story":{"id":"story_en_c2_1","title":"The farewell speech","text":["Officially, Martin was leaving \"to pursue other opportunities,\" a euphemism so worn that nobody bothered to look up from the cake. There was a tacit agreement that no one would mention the merger.","His manager gave the speech. It was warm, articulate and faintly patronizing, and it praised his \"unforgettable energy,\" a phrase whose connotations were left for each of us to work out.","Then Martin was coaxed into saying a few words. He thanked everyone. He said he had learned more here than he could ever put into writing, on the advice of his lawyer. The laughter came a second late, as it does when people are checking whether they are allowed to.","It was, ironically, the most honest meeting we had ever had. I wrote his last line down verbatim: \"I'd say I'll miss you all, figuratively speaking.\""],"ask":[["What had really happened to Martin?","He had been let go, probably because of the merger."],["Why did the laughter come late?","People were checking whether it was safe to laugh at the joke."]],"at":[1.97,14.04,26.47,41.36],"atMan":[2.02,13.56,25.24,39.98]},"speak":"Retell the speech as if you were Martin, saying what you truly meant. Then make it polite again.","write":"Write a polite message that says no without ever using the word \"no\".","cards":[
+  {"id":"en_c2_euphemism","word":"euphemism","sentence":"\"Let go\" is a euphemism for \"fired.\"","say":1.92,"sayMan":1.75},
+  {"id":"en_c2_innuendo","word":"innuendo","sentence":"The article was full of innuendo.","say":1.82,"sayMan":1.78},
+  {"id":"en_c2_connotation","word":"connotation","sentence":"\"Cheap\" has a negative connotation.","say":1.93,"sayMan":2.07},
+  {"id":"en_c2_colloquial","word":"colloquial","sentence":"His writing is colloquial and warm.","say":1.53,"sayMan":1.63},
+  {"id":"en_c2_patronizing","word":"patronizing","sentence":"Don't use that patronizing tone with me.","say":2.0,"sayMan":2.02},
+  {"id":"en_c2_tacit","word":"tacit","sentence":"We had a tacit agreement not to ask.","say":1.75,"sayMan":1.56},
+  {"id":"en_c2_ironic","word":"ironic","sentence":"It's ironic that the fire station burned down.","say":1.67,"sayMan":1.43},
+  {"id":"en_c2_verbatim","word":"verbatim","sentence":"She repeated my words verbatim.","say":1.8,"sayMan":1.63},
+  {"id":"en_c2_coax","word":"coax","sentence":"I managed to coax the cat out of the tree.","say":1.62,"sayMan":1.41},
+  {"id":"en_c2_bogus","word":"bogus","sentence":"The email turned out to be bogus.","say":1.74,"sayMan":1.76},
+  {"id":"en_c2_figuratively","word":"figuratively","sentence":"I meant it figuratively, not literally.","say":1.98,"sayMan":1.92},
+  {"id":"en_c2_articulate","word":"articulate","sentence":"She is articulate even when she is angry.","say":1.84,"sayMan":1.85}
+]},
+{"n":2,"title":"Looking back","language":"en","level":"C2","color":"#FF8DB8","story":{"id":"story_en_c2_2","title":"The house on Mill Lane","text":["We went back to empty the house in October. My grandfather had been meticulous, and every drawer held its own small archive: receipts, seeds, the batteries of long-dead radios, each dated in his careful hand.","I had expected melancholy. What I hadn't expected was to be elated by a shopping list. \"Bread, nails, something nice for Ruth,\" it said, and for a moment the kitchen echoed with the two of them.","My brother, who has no patience for nostalgia, sat on the stairs and said nothing at all, which is how he laments. We stayed until the light went, unraveling old arguments that, in hindsight, had only ever been about who was loved more.","Then we locked the door. I kept the list. It is a slip of paper, as ephemeral a thing as a person can leave behind, and it has outlasted the house."],"ask":[["Why did the shopping list make the writer so happy?","It showed the grandfather's small, everyday love for Ruth."],["What does the last line suggest?","Small signs of love can last longer than solid things."]],"at":[2.11,15.65,27.53,42.26],"atMan":[2.13,14.76,25.98,39.5]},"speak":"Describe an object that brings back a whole time in your life. Let the feeling show without naming it.","write":"Write a short memory in which a small object carries the meaning.","cards":[
+  {"id":"en_c2_nostalgia","word":"nostalgia","sentence":"That song fills me with nostalgia.","say":1.88,"sayMan":1.94},
+  {"id":"en_c2_hindsight","word":"hindsight","sentence":"In hindsight, I should have listened.","say":1.52,"sayMan":1.63},
+  {"id":"en_c2_wistful","word":"wistful","sentence":"She gave a wistful smile at the old photo.","say":1.69,"sayMan":1.59},
+  {"id":"en_c2_ephemeral","word":"ephemeral","sentence":"Fame on the internet is ephemeral.","say":1.67,"sayMan":1.66},
+  {"id":"en_c2_melancholy","word":"melancholy","sentence":"Empty beaches have a melancholy beauty.","say":1.99,"sayMan":1.98},
+  {"id":"en_c2_ruminate","word":"ruminate","sentence":"Try not to ruminate on old mistakes.","say":1.79,"sayMan":1.66},
+  {"id":"en_c2_solitude","word":"solitude","sentence":"He enjoys the solitude of early mornings.","say":1.65,"sayMan":1.76},
+  {"id":"en_c2_echo","word":"echo","sentence":"Her words still echo in my mind.","say":1.33,"sayMan":1.42},
+  {"id":"en_c2_meticulous","word":"meticulous","sentence":"Grandpa kept meticulous records.","say":2.0,"sayMan":1.87},
+  {"id":"en_c2_lament","word":"lament","sentence":"People lament the loss of the old theater.","say":1.42,"sayMan":1.38},
+  {"id":"en_c2_elated","word":"elated","sentence":"We were elated when the letter arrived.","say":1.62,"sayMan":1.52},
+  {"id":"en_c2_unravel","word":"unravel","sentence":"Little by little, the plan began to unravel.","say":1.53,"sayMan":1.8}
 ]}
 ]
